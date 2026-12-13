@@ -1,6 +1,6 @@
 # Color Shift — Roadmap
 
-*Status: Active — web Phases 1–7 complete; Phase 8 awaiting Unsplash approval*
+*Status: Active — web Phases 1–8 complete; Unsplash production access approved 2026-10-19*
 *Written: 2026-09-26*
 
 Full product vision lives in `specs-context/spec-color-shift.md` and `specs-context/style-guide-color-shift.md`. This roadmap breaks that vision into buildable phases. Each phase has its own file in this folder.
@@ -14,7 +14,7 @@ Full product vision lives in `specs-context/spec-color-shift.md` and `specs-cont
 | 5 | `phase-5-theming-responsive.md` | Theming (light mode) + responsive mobile | Implemented/browser-verified 2026-10-02; device checks pending |
 | 6 | `phase-6-extended-input-layouts.md` | Personal photo input + editable specimen text | Implemented/browser-verified 2026-10-06 |
 | 7 | `phase-7-animation-polish.md` | Animation polish (GSAP, score odometer, DialKit) | Complete |
-| 8 | `phase-8-loose-ends-hardening.md` | Loose ends & hardening (CI, deps, docs, fixes, privacy policy) | Nearly complete — Unsplash approval pending (submitted 2026-10-11) |
+| 8 | `phase-8-loose-ends-hardening.md` | Loose ends & hardening (CI, deps, docs, fixes, privacy policy) | Complete — Unsplash production access approved 2026-10-19 (submitted 2026-10-11) |
 | 9 | `phase-9-native-platforms.md` | Native platforms (iOS + macOS) | In progress — iOS foundation initialized 2026-10-11 |
 | 10 | `phase-10-app-store-launch.md` | App Store launch (iOS, optional macOS, depends on Phase 8 privacy policy) | Draft |
 | — | `stretch.md` | Figma MCP export | Stretch, unscheduled |
@@ -23,7 +23,7 @@ Full product vision lives in `specs-context/spec-color-shift.md` and `specs-cont
 
 *Phase 8 (Loose Ends & Hardening) was inserted on 2026-10-07 to address infrastructure gaps, documentation, and deferred fixes before release. Phase 8 now includes a privacy policy (item 8), required for App Store submission. The native platforms phase was renumbered from Phase 8 to Phase 9. Phase 7 was completed and merged to main on 2026-10-08; Phase 8 follows sequentially.*
 
-*Phase 10 (App Store Launch) was added on 2026-10-07 to cover iOS (and optional macOS) App Store submission, review, and release. It depends on Phase 9 (native app implementation) and Phase 8's Unsplash production access approval.*
+*Phase 10 (App Store Launch) was added on 2026-10-07 to cover iOS (and optional macOS) App Store submission, review, and release. It depends on Phase 9 (native app implementation) and Phase 8's Unsplash production access, approved on 2026-10-19.*
 
 The scrollable gallery layout and rotating specimen fonts were removed from Phase 6 on 2026-10-06; neither is scheduled in this roadmap.
 

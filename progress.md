@@ -1,5 +1,9 @@
 # Progress Log
 
+## 2026-10-19 - Unsplash production access approved
+
+Unsplash granted production API access on 2026-10-19. The production-access application submitted on 2026-10-11 is approved, which closes that Phase 8 release dependency. The approval date is recorded in `docs/phase-8-release-checklist.md`, `plan/roadmap.md`, and `plan/phase-8-loose-ends-hardening.md`.
+
 ## 2026-10-11 - Social preview and SEO foundation added
 
 Added the supplied 1200 × 630 Open Graph image with descriptive alt text and reused it for large Twitter cards. Centralized the production URL, titles, descriptions, and social metadata; added route-specific canonicals for the app, Privacy Policy, and Terms of Service; and expanded crawler directives with large-image previews.
@@ -12,13 +16,13 @@ Added a Changelog drawer generated directly from this progress log, keeping `pro
 
 Linked the drawer from both desktop and mobile footers and kept the Markdown parsing on the server so the browser only receives the small GSAP timeline controller.
 
-## 2026-10-11 - Phase 8 implementation complete; release awaiting Unsplash approval
+## 2026-10-11 - Phase 8 implementation complete; Unsplash application submitted
 
 Phase 7 is complete. ColorFields, score thresholds, and Export animate real box dimensions with easeOutQuart, using 0.3s enter and 0.25s exit timing. Text, swatches, borders, and editor controls retain their natural geometry throughout the transition.
 
 Phase 8 implementation is complete. CI, production dependency hardening, the dropped responsive-easing cleanup, README and testing documentation, privacy/terms routes, and spec reconciliation are done. Final interface polish added file-based Next.js app icons (`favicon.ico`, `icon.svg`, and `apple-icon.png`) and updated the Contrast Result light palette from Figma across Good, Bad, and Meh states, including distinct divider, threshold, selected-pill, and metadata colors while preserving the dark palette.
 
-The Unsplash production-access application was submitted on 2026-10-11. Approval is the only remaining Phase 8 release dependency and is external to the implementation; record the approval date in `docs/phase-8-release-checklist.md` when Unsplash responds.
+The Unsplash production-access application was submitted on 2026-10-11. Approval was the only remaining Phase 8 release dependency and was external to the implementation. Unsplash granted production access on 2026-10-19.
 
 Closeout validation passed: lint, deterministic tests, TypeScript through `npx next build --webpack`, the production dependency audit, and every production-capable Chrome suite run sequentially against the build. The development-only DialKit suite passed separately against `next dev`. The final favicon and Contrast Result pass also passed lint, deterministic tests, a webpack production build, and visual verification against Figma node `3359:1577` in the local Light UI. The Phase 5 regression now covers stable editor ownership during pending theme-aware Space generation and footer-portal replacement during mobile breakpoint re-entry; no browser console errors were reported.
 

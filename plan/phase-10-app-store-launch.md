@@ -76,7 +76,7 @@ Publish the Color Shift iOS app (and optionally macOS) on the Apple App Store fo
 **Scope:**
 - Verify in-app attribution for Unsplash photos matches guideline requirements (photographer name, "Unsplash" link with UTM parameters) as implemented in Phase 9.
 - Confirm download tracking (`links.download_location`) is functional and server-side.
-- Ensure Unsplash production access is approved (Phase 8 prerequisite) before submission.
+- Unsplash production access was approved on 2026-10-19 (Phase 8 prerequisite).
 - Prepare reviewer notes in App Store Connect explaining Unsplash integration, attribution, and compliance if helpful for review.
 
 **Done when:** In-app attribution and download tracking are verified; Unsplash production access is confirmed; reviewer notes (if needed) are prepared.
