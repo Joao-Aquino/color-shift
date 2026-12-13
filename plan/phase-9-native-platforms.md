@@ -34,7 +34,7 @@ Bring the same two-color specimen + WCAG/APCA scoring experience to native platf
 ## Open questions to resolve before building
 - Repository: resolved. Native development lives in `Joao-Aquino/color-shift-apple`; this repository retains the cross-project roadmap and product specification.
 - Shared color/contrast logic: resolved. Port WCAG/APCA scoring to a shared Swift package and verify parity against golden values from the TypeScript implementation.
-- Ordering: resolved. Native development can begin while Phase 8 awaits Unsplash production approval. Approval remains required before public release.
+- Ordering: resolved. Native development can proceed alongside Phase 8. Unsplash approved production access on 2026-10-19; that approval covers public release of the web and native apps.
 
 ## Explicitly out of scope for Phase 9
 - Camera capture on iOS.

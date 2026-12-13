@@ -1,6 +1,6 @@
 # Color Shift — Phase 8 Spec
 
-*Status: Nearly complete — only Unsplash production approval remains pending; submitted 2026-10-11.*
+*Status: Complete — Unsplash production access approved on 2026-10-19; application submitted 2026-10-11.*
 *Written: 2026-10-07*
 
 ## Goal
@@ -25,9 +25,9 @@ Harden the existing web implementation by filling infrastructure gaps, addressin
 **Note:** `tsc` currently requires `next typegen` to run first; the workflow must preserve this order.
 
 ### 2. Unsplash Production Access
-**Status:** Pending approval. Compliance, tracking, error handling, and application materials are complete; the production-access application was submitted on 2026-10-11.
+**Status:** Approved on 2026-10-19. Compliance, tracking, error handling, and application materials are complete; the production-access application was submitted on 2026-10-11.
 
-**Why:** The Unsplash API is currently in demo mode (50 requests/hour). Intermittent 403 responses noted in `progress.md` are likely rate-limit failures. Production access raises the limit and is required before public release — John intends to ship the iOS app to the App Store, which requires production Unsplash access.
+**Why:** The Unsplash API was in demo mode (50 requests/hour). Intermittent 403 responses noted in `progress.md` are likely rate-limit failures. Production access raises the limit and is required before public release — John intends to ship the iOS app to the App Store, which requires production Unsplash access. Unsplash granted that access on 2026-10-19.
 
 **Scope:**
 - Confirm the current access tier and 403 root cause (demo-tier rate limits).
@@ -40,6 +40,8 @@ Harden the existing web implementation by filling infrastructure gaps, addressin
 - Consider response caching to reduce API call volume during development.
 
 **Done when:** Unsplash approves production access. Download tracking is implemented and verified, the application was submitted with complete guideline compliance, and improved error handling is in place.
+
+**Completed (2026-10-19):** Unsplash approved production access. Download tracking is implemented and verified, the application submitted on 2026-10-11 described the guideline compliance, and improved error handling is in place.
 
 **Note:** The native iOS/macOS app (Phase 9) must follow the same guidelines: proxy API calls through the server route (never embed the key in the native app), track downloads, and show attribution. Production access approval covers both web and native apps.
 
@@ -175,4 +177,4 @@ Phase 7 (animation polish) was completed and merged to `main` on 2026-10-08. Thi
 - Privacy policy is live at `www.colorshiftapp.com/privacy` and linked from the app.
 - Spec/implementation drift items are resolved and documented.
 
-The web app is production-ready from an infrastructure, stability, and documentation perspective. Unsplash production approval, submitted on 2026-10-11, is the only remaining Phase 8 item.
+The web app is production-ready from an infrastructure, stability, and documentation perspective. Unsplash granted production access on 2026-10-19; the application was submitted on 2026-10-11.
